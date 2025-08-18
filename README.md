@@ -1,22 +1,21 @@
 # Trabalho Prático - Semana-01
 
 ## Informações Gerais
-git checkout -b pedro
 Nome:Pedro Henrique Amaral Morais
 Matricula: 00904352
 
 ## Tela de inspeção com navegador
 
-<img src="alistamento.jpg.png" alt="" width="200px">
+<img src="alistamento.jpg.png" alt="" 
 
 ## Tela de projeto no Replit
 
-<img src="print.jpg.png" alt="" width="200px">
+<img src="print.jpg.png" alt="" 
 
 
 ## Orientações sobre Linguagem MarkDown
 
-Acesse e leia o [tutorial do GitHub com a sintaxe básica para escrita de texto em Markdown
+Acesse e leia o [tutorial do GitHub com a sintaxe básica para escrita de texto em Markdown](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
 
 Veja aqui o exemplo de como colocar uma imagem nos locais acima. 
 
