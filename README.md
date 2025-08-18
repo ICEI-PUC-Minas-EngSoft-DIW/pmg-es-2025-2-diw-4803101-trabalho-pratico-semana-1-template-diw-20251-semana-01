@@ -1,17 +1,16 @@
 # Trabalho Prático - Semana-01
 
 ## Informações Gerais
-
-Nome:
-Matricula:
+Nome:Pedro Henrique Amaral Morais
+Matricula: 00904352
 
 ## Tela de inspeção com navegador
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
+<img src="alistamento.jpg.png" alt="" 
 
 ## Tela de projeto no Replit
 
-`<Coloque aqui o print da tela do projeto no Replit>`
+<img src="print.jpg.png" alt="" 
 
 
 ## Orientações sobre Linguagem MarkDown
